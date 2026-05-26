@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === TOKENS PADRÃO | inicio === */
+:root {
+  --bg-background: #060913;
+  --bg-surface: color-mix(in srgb, #060913 95%, white);
+  --bg-surface-secondary: color-mix(in srgb, #060913 90%, white);
+  --bg-popover: color-mix(in srgb, #060913 85%, white);
+  --bg-overlay: color-mix(in srgb, black 60%, transparent);
+  --bg-muted: color-mix(in srgb, #060913 85%, #718296);
+  --bg-primary: #00e5ff;
+  --bg-secondary: color-mix(in srgb, #060913 80%, #00e5ff);
+  --bg-accent: color-mix(in srgb, #00e5ff 70%, white);
+  --bg-success: color-mix(in srgb, #10b981 15%, #060913);
+  --bg-warning: color-mix(in srgb, #f59e0b 15%, #060913);
+  --bg-error: color-mix(in srgb, #ef4444 15%, #060913);
+  --bg-info: color-mix(in srgb, #3b82f6 15%, #060913);
+  --bg-primary-hover: color-mix(in srgb, #00e5ff 85%, white);
+  --bg-primary-active: color-mix(in srgb, #00e5ff 70%, white);
+  --bg-primary-disabled: color-mix(in srgb, #00e5ff 30%, #718296);
+  --bg-surface-hover: color-mix(in srgb, #060913 92%, white);
+  --bg-surface-selected: color-mix(in srgb, #060913 85%, #00e5ff);
+  --text-text: #f0f4f8;
+  --text-muted: #718296;
+  --text-placeholder: color-mix(in srgb, #718296 50%, #060913);
+  --text-inverse: #060913;
+  --text-link: #00e5ff;
+  --text-primary: #060913;
+  --text-success: #10b981;
+  --text-warning: #f59e0b;
+  --text-destructive: #ef4444;
+  --text-info: #3b82f6;
+  --border-border: #2962ff;
+  --border-input: color-mix(in srgb, #2962ff 40%, #060913);
+  --border-focus: #00e5ff;
+  --ring-ring: color-mix(in srgb, #00e5ff 30%, transparent);
+  --font-h1: Rajdhani, sans-serif;
+  --font-h2: Space Mono, monospace;
+  --font-p: Exo 2, sans-serif;
+}
+/* === TOKENS PADRÃO | fim === */
+
+/* === BASE GLOBAL | inicio === */
+* {
+  transition:
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg-background);
+  color: var(--text-text);
+  font-family: var(--font-p), sans-serif;
+}
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--bg-primary);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--bg-muted);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-border);
+}
+/* === BASE GLOBAL | fim === */
+
+/* === UTILITÁRIOS VISUAIS | inicio === */
+.grade-tema {
+  background-image:
+    linear-gradient(to right, currentColor 1px, transparent 1px),
+    linear-gradient(to bottom, currentColor 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.sombra-tema {
+  box-shadow: 0 18px 60px color-mix(in srgb, var(--bg-primary) 18%, transparent);
+}
+/* === UTILITÁRIOS VISUAIS | fim === */
